@@ -1,0 +1,34 @@
+.TH BEERAR 1 "2026-11-29" "BeeRAR 1.0.0" "User Commands"
+.SH NAME
+BeeRAR \- Qt 6 desktop archive manager
+.SH SYNOPSIS
+.B BeeRAR
+.RI [ OPTION ]
+.RI [ FILE ...]
+.SH DESCRIPTION
+.B BeeRAR
+opens and extracts ZIP, 7-Zip, RAR/RAR5, TAR, ISO, CAB and other archive
+formats supported by libarchive. It can also create ZIP, 7-Zip and TAR
+archives, optionally with an AES-256 password for ZIP, and manage the
+contents of writable archives.
+.SH OPTIONS
+.TP
+.BI \-\-add " FILE..."
+Open the "Create archive" dialog with the given files preselected.
+.TP
+.BI \-\-extract\-here " ARCHIVE..."
+Extract each archive next to itself, then exit.
+.TP
+.BI \-\-extract\-to\-folder " ARCHIVE..."
+Extract each archive into a subdirectory named after the archive, then exit.
+.TP
+.IP \(bu 2
+With no options, a file argument opens that archive in the main window.
+.SH FILES
+.TP
+.I /usr/share/applications/beerar.desktop
+Desktop entry, including "Extract here" and "Extract to subfolder" actions.
+.SH SEE ALSO
+.BR 7z (1),
+.BR tar (1),
+.BR unzip (1)

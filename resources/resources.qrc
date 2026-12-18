@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="icons/check.svg">check.svg</file>
+        <file alias="icons/beerar.svg">beerar.svg</file>
+    </qresource>
+</RCC>

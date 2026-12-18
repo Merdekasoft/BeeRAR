@@ -1,0 +1,58 @@
+# Build directories
+build/
+_build/
+obj-*/
+*.build/
+
+# CPack packaging
+_CPack_Packages/
+
+# Build artifacts
+*.deb
+*.rpm
+*.dmg
+*.exe
+*.msi
+*.AppImage
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+*.cmake
+
+# Qt generated
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+
+# Object files
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.dll
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.orig
+*.tmp
+*.bak
+
+# qt-integration (generated)
+qt-integration/
