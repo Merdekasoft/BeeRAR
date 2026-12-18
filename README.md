@@ -2,6 +2,8 @@
 
 Pengelola arsip desktop berbasis **Qt 6 (C++17)** dan **libarchive**, dengan tampilan bergaya Material You (tema terang, aksen madu).
 
+![BeeRAR Screenshot](screenshots/beerar.png)
+
 ## Fitur
 
 **Membuka dan mengekstrak** — ZIP, 7-Zip, **RAR/RAR5**, TAR (gz, bz2, xz, zst), ISO, CAB, LZH, CPIO, XAR, dan format lain yang didukung libarchive.
@@ -76,3 +78,7 @@ QT_QPA_PLATFORM=offscreen ./build/gui_flow arsip.zip arsip-berpassword.zip /tmp/
 | `src/MainWindow.*` | Jendela utama, aksi, drag & drop, mode baris perintah |
 | `src/Dialogs.*`, `ProgressDialog.*`, `BreadcrumbBar.*` | Dialog buat/ekstrak, progress, breadcrumb |
 | `src/Theme.*` | Palet Material You, stylesheet, ikon SVG berwarna |
+
+## Lisensi
+
+GPL-3.0-or-later
